@@ -1,0 +1,2 @@
+-keep class com.cocktailassist.data.model.** { *; }
+-keep class com.cocktailassist.data.database.** { *; }
